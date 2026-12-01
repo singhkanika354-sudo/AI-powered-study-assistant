@@ -8,11 +8,11 @@ An interactive study platform built with HTML, CSS, and vanilla JavaScript. It r
 
 ✨ Features
 Module	What it does
-🤖 AI Tutor & Live Search -	Search any topic and get a structured explanation from the Wikipedia API, with a built-in knowledge base as fallback
-➗ Math Solver	- Solves linear equations (e.g. 3x + 7 = 22) step by step and evaluates arithmetic expressions
-📝 Smart Notes Summarizer	- Paste lecture notes to get key takeaways and extracted key terms
-🗂️ 3D Flashcards -	Generates 6 flip cards for any topic, with shuffle and navigation
-🧠 Practice Quiz -	Generates a 5-question multiple-choice quiz with instant grading and explanations
-⏱️ Study Planner -	Pomodoro timer (25/5 minutes) and a task checklist with progress tracking
-🌓 Dark Mode -	Theme toggle with saved preference
-⚡ Optional Gemini API	- Paste your own Google Gemini key for generative AI answers
+🤖 AI Tutor & Live Search -	Search any topic and get a structured explanation from the Wikipedia API, with a built-in knowledge base as fallback. || 
+➗ Math Solver	- Solves linear equations (e.g. 3x + 7 = 22) step by step and evaluates arithmetic expressions. ||
+📝 Smart Notes Summarizer	- Paste lecture notes to get key takeaways and extracted key terms.||
+🗂️ 3D Flashcards -	Generates 6 flip cards for any topic, with shuffle and navigation. ||
+🧠 Practice Quiz -	Generates a 5-question multiple-choice quiz with instant grading and explanations. ||
+⏱️ Study Planner -	Pomodoro timer (25/5 minutes) and a task checklist with progress tracking. ||
+🌓 Dark Mode -	Theme toggle with saved preference. ||
+⚡ Optional Gemini API	- Paste your own Google Gemini key for generative AI answers. ||
